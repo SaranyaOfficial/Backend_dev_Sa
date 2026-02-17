@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace QuiltTracker.Shared.ViewModel.DistributionList
+{
+    public class AddDistributionListViewModel
+    {
+        public int Id { get; set; }
+        
+        [Required]
+        public string Name { get; set; }
+        
+        [Required]
+        public int OwnerId { get; set; }
+        [Required]
+        public int EmailScenarioId { get; set; }
+        public List<AddDistributionListMemberViewModel> DistributionListMembers { get; set; } = new List<AddDistributionListMemberViewModel>();
+    }
+}

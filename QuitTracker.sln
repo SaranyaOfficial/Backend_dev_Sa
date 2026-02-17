@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuiltTracker.Api", "QuiltTracker.Api\QuiltTracker.Api.csproj", "{53D6EC1C-63B7-4498-90A1-72CED6268A58}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuiltTracker.Shared", "QuiltTracker.Shared\QuiltTracker.Shared.csproj", "{6435DCFB-C46F-46CE-9FB9-25F72DED6CC2}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuiltTracker.Data", "QuiltTracker.Data\QuiltTracker.Data.csproj", "{7452F0E1-BF70-45EF-A0DD-9E83189E708E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuitTracker.Service", "QuitTracker.Service\QuitTracker.Service.csproj", "{B7B56D98-5D8D-4249-B021-C10D42E1579F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "QuiltTracker.WebJob", "QuiltTracker.WebJob\QuiltTracker.WebJob.csproj", "{D08969DF-4506-494A-9F99-4D364327F91E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		QA|Any CPU = QA|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53D6EC1C-63B7-4498-90A1-72CED6268A58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53D6EC1C-63B7-4498-90A1-72CED6268A58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53D6EC1C-63B7-4498-90A1-72CED6268A58}.QA|Any CPU.ActiveCfg = QA|Any CPU
+		{53D6EC1C-63B7-4498-90A1-72CED6268A58}.QA|Any CPU.Build.0 = QA|Any CPU
+		{53D6EC1C-63B7-4498-90A1-72CED6268A58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53D6EC1C-63B7-4498-90A1-72CED6268A58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6435DCFB-C46F-46CE-9FB9-25F72DED6CC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6435DCFB-C46F-46CE-9FB9-25F72DED6CC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6435DCFB-C46F-46CE-9FB9-25F72DED6CC2}.QA|Any CPU.ActiveCfg = QA|Any CPU
+		{6435DCFB-C46F-46CE-9FB9-25F72DED6CC2}.QA|Any CPU.Build.0 = QA|Any CPU
+		{6435DCFB-C46F-46CE-9FB9-25F72DED6CC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6435DCFB-C46F-46CE-9FB9-25F72DED6CC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7452F0E1-BF70-45EF-A0DD-9E83189E708E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7452F0E1-BF70-45EF-A0DD-9E83189E708E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7452F0E1-BF70-45EF-A0DD-9E83189E708E}.QA|Any CPU.ActiveCfg = QA|Any CPU
+		{7452F0E1-BF70-45EF-A0DD-9E83189E708E}.QA|Any CPU.Build.0 = QA|Any CPU
+		{7452F0E1-BF70-45EF-A0DD-9E83189E708E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7452F0E1-BF70-45EF-A0DD-9E83189E708E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7B56D98-5D8D-4249-B021-C10D42E1579F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7B56D98-5D8D-4249-B021-C10D42E1579F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7B56D98-5D8D-4249-B021-C10D42E1579F}.QA|Any CPU.ActiveCfg = QA|Any CPU
+		{B7B56D98-5D8D-4249-B021-C10D42E1579F}.QA|Any CPU.Build.0 = QA|Any CPU
+		{B7B56D98-5D8D-4249-B021-C10D42E1579F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7B56D98-5D8D-4249-B021-C10D42E1579F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D08969DF-4506-494A-9F99-4D364327F91E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D08969DF-4506-494A-9F99-4D364327F91E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D08969DF-4506-494A-9F99-4D364327F91E}.QA|Any CPU.ActiveCfg = Debug|Any CPU
+		{D08969DF-4506-494A-9F99-4D364327F91E}.QA|Any CPU.Build.0 = Debug|Any CPU
+		{D08969DF-4506-494A-9F99-4D364327F91E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D08969DF-4506-494A-9F99-4D364327F91E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2774A080-13AD-4011-A382-85D564FED300}
+	EndGlobalSection
+EndGlobal

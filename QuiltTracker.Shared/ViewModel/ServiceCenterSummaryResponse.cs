@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace QuiltTracker.Shared.ViewModel
+{
+    public class ServiceCenterSummaryResponse
+    {
+        public List<ServiceCenterLocationVM> Locations { get; set; } = new();
+        public PagingParameterValues PagingParameters { get; set; }
+    }
+}

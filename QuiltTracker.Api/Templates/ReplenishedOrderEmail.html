@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style>
+        .container {            
+            width: fit-content;
+            margin: auto;
+        }
+        main {
+            margin: 30px 0px;
+        }
+        a.password-reset {         
+            display: block;
+            width: fit-content;
+            margin: auto;
+            text-decoration: none;
+            background-color: #00ddaa;
+            font-size: 1.2rem;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>
+            Hello,
+        </p>
+        <p>
+            This message is sent to notify you that a replenishment order has been approved by @@customerName@@. The replenishment order has been routed to the nearest QProducts Service Center and transportation to @@locationValue@@
+            will be arranged within the next 3-5 business day. Details about the replenishment can be found below:
+        </p>
+        <p>
+            P/N:@@PartNumber@@
+        </p>
+        <p>
+            Customer Facing Description:@@CustomerFacingDescription@@
+        </p>
+        <p>
+            Replenishment Quantity:@@ReplenishmentQuantity@@
+        </p>
+        <p>
+            Best Regards, <br>
+            QProducts & Services Team
+        </p>
+    </div>
+</body>
+</html>
